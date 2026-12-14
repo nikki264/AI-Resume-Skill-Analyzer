@@ -1,0 +1,11 @@
+{
+    "name": "Student",
+    "email": "student@gmail.com",
+    "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Pandas",
+        "NumPy"
+    ]
+}

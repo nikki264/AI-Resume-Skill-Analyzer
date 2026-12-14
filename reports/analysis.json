@@ -1,0 +1,18 @@
+{
+    "matched_skills": [
+        "pandas",
+        "python",
+        "sql"
+    ],
+    "missing_skills": [
+        "excel",
+        "power bi"
+    ],
+    "match_percentage": 60.0,
+    "candidate_name": "Student",
+    "statistics": {
+        "average_match": 60.0,
+        "highest_match": 60.0,
+        "lowest_match": 60.0
+    }
+}
